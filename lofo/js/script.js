@@ -917,7 +917,12 @@ document.addEventListener("DOMContentLoaded", function () {
                             );
 
                             pesanKelola.textContent = hasilStatus.message;
-                            await tampilkanDetailBarang();
+                            barang.status = "Sudah Dikembalikan";
+                            status.textContent = barang.status;
+                            status.classList.remove("belum-diambil");
+                            status.classList.add("dikembalikan");
+                            kelola.remove();
+                            info.appendChild(pesanKelola);
                         } catch (error) {
                             pesanKelola.textContent = error.message;
                             pesanKelola.classList.add("error");
