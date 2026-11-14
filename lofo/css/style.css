@@ -1356,8 +1356,8 @@ a {
     font-weight: 600;
 }
 
-#btnTelegram i {
-    font-size: 22px;
-    color: #29A9EB;
+#btnTelegram .telegram-logo {
+    width: 22px;
+    height: 22px;
     flex: 0 0 22px;
 }
