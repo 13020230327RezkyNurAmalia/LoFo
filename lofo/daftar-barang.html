@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Daftar Barang Temuan - LoFo</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                <a href="index.html">
+                    <img
+                        src="assets/images/LoFo.png"
+                        alt="Logo LoFo"
+                    >
+                </a>
+            </div>
+
+            <ul class="nav-menu">
+
+                <li>
+                    <a href="index.html">
+                        Beranda
+                    </a>
+                </li>
+
+                <li>
+                    <a href="posting.html">
+                        Posting Barang
+                    </a>
+                </li>
+
+                <li>
+                    <a href="tentang-kami.html">
+                        Tentang Kami
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- HERO -->
+    <section class="hero daftar-hero">
+
+        <div class="hero-content">
+
+            <span class="hero-label">
+                DAFTAR BARANG TEMUAN
+            </span>
+
+            <h1>
+                Temukan Barang<br>
+                yang Anda Cari
+            </h1>
+
+            <p>
+                Jelajahi seluruh informasi barang temuan
+                di lingkungan Universitas Muslim Indonesia.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- SEARCH DAN FILTER -->
+    <section class="search-section">
+
+        <input
+            type="text"
+            id="searchDaftar"
+            placeholder="Cari nama barang atau lokasi..."
+        >
+
+
+        <!-- FILTER STATUS -->
+        <select id="filterStatusDaftar">
+
+            <option value="">
+                Semua Status
+            </option>
+
+            <option value="Belum Diambil">
+                Belum Diambil
+            </option>
+
+            <option value="Sudah Dikembalikan">
+                Sudah Dikembalikan
+            </option>
+
+        </select>
+
+
+        <!-- FILTER KATEGORI -->
+        <select id="filterKategoriDaftar">
+
+            <option value="">
+                Semua Kategori
+            </option>
+
+            <!-- VALUE = ID KATEGORI DI DATABASE -->
+
+            <option value="1">
+                Elektronik
+            </option>
+
+            <option value="2">
+                Tas
+            </option>
+
+            <option value="3">
+                Dompet
+            </option>
+
+            <option value="4">
+                Pakaian
+            </option>
+
+            <option value="5">
+                Aksesori
+            </option>
+
+            <option value="6">
+                Dokumen
+            </option>
+
+            <option value="7">
+                Lainnya
+            </option>
+
+        </select>
+
+    </section>
+
+
+    <!-- DAFTAR BARANG -->
+    <main class="container">
+
+        <div class="section-heading">
+
+            <h2>
+                Daftar Barang Temuan
+            </h2>
+
+            <span id="jumlahBarang">
+                Menampilkan barang temuan
+            </span>
+
+        </div>
+
+
+        <!-- BARANG DARI DATABASE -->
+        <div
+            class="barang-container"
+            id="daftarSemuaBarang">
+        </div>
+
+
+        <!-- PESAN KOSONG -->
+        <div
+            id="pesanBarangKosong"
+            style="display: none;"
+        >
+
+            <h3>
+                Belum Ada Barang Temuan
+            </h3>
+
+            <p>
+                Barang yang Anda cari belum tersedia.
+            </p>
+
+        </div>
+
+
+        <!-- CTA -->
+        <div class="posting-cta">
+
+            <h2>
+                Menemukan Barang yang Belum Terdaftar?
+            </h2>
+
+            <p>
+                Bantu pemilik menemukan barangnya kembali
+                dengan melaporkan barang temuan.
+            </p>
+
+            <a
+                href="posting.html"
+                class="btn-primary"
+            >
+                + Posting Barang Temuan
+            </a>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div>
+
+            <h2>
+                LoFo - Lost and Found
+            </h2>
+
+            <p>
+                © 2026 LoFo. All rights reserved.
+            </p>
+
+        </div>
+
+        <div class="telegram-container">
+            <a href="#" id="btnTelegram">
+                <span aria-hidden="true">✈</span>
+                Join Grup Telegram
+            </a>
+
+            <div id="pilihanGrup">
+                <a href="https://t.me/+5aT-_yGzYe01Nzc1" target="_blank" rel="noopener noreferrer">
+                    Grup Telegram 1
+                </a>
+                <a href="https://t.me/+99J6SUcgh8Y5ZjBl" target="_blank" rel="noopener noreferrer">
+                    Grup Telegram 2
+                </a>
+            </div>
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="js/script.js?v=20261111-2"></script>
+
+</body>
+
+</html>

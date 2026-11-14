@@ -1,0 +1,289 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Posting Barang - LoFo</title>
+
+    <link rel="stylesheet" href="css/style.css?v=20261108-4">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                <a href="index.html">
+                    <img src="assets/images/LoFo.png" alt="Logo LoFo">
+                </a>
+            </div>
+
+            <ul class="nav-menu">
+                <li>
+                    <a href="index.html">Beranda</a>
+                </li>
+
+                <li>
+                    <a href="posting.html" class="active">
+                        Posting Barang
+                    </a>
+                </li>
+
+                <li>
+                    <a href="tentang-kami.html">Tentang Kami</a>
+                </li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero posting-hero">
+
+        <div class="hero-content">
+
+            <span class="hero-label">
+                LAPORKAN BARANG TEMUAN
+            </span>
+
+            <h1>
+                Bagikan Informasi<br>
+                Barang Temuanmu!
+            </h1>
+
+            <p>
+                Bantu pemilik menemukan kembali barangnya.
+                Isi formulir berikut dengan informasi yang jelas
+                dan lengkap.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- FORM POSTING -->
+    <main class="posting-container">
+
+        <div class="posting-heading">
+            <h2>Formulir Barang Temuan</h2>
+
+            <p>
+                Lengkapi informasi barang yang kamu temukan.
+            </p>
+        </div>
+
+
+        <form id="formPosting" enctype="multipart/form-data">
+
+            <!-- NAMA BARANG -->
+            <div class="form-group">
+
+                <label for="namaBarang">
+                    Nama Barang <span>*</span>
+                </label>
+
+                <input
+                    type="text"
+                    id="namaBarang"
+                    name="nama_barang"
+                    placeholder="Contoh: Tas Ransel Hitam"
+                    maxlength="100"
+                    required
+                >
+
+            </div>
+
+
+            <!-- KATEGORI -->
+            <div class="form-group">
+                <label for="kategoriBarang">
+                    Kategori <span>*</span>
+                </label>
+
+                <select id="kategoriBarang" name="id_kategori" required>
+                     <option value="">Pilih Kategori</option>
+                </select>
+            </div>
+
+            <div
+                aria-hidden="true"
+                style="position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden;"
+            >
+                <label for="website">Leave this field empty</label>
+                <input
+                    type="text"
+                    id="website"
+                    name="website"
+                    tabindex="-1"
+                    autocomplete="off"
+                >
+            </div>
+
+            <!-- FOTO BARANG -->
+            <div class="form-group">
+
+                <label for="fotoBarang">
+                    Foto Barang <span>*</span>
+                </label>
+
+                <div class="upload-box">
+
+                    <input
+                        type="file"
+                        id="fotoBarang"
+                        name="foto_barang"
+                        accept="image/jpeg,image/png"
+                        required
+                    >
+
+                    <p>
+                        Pilih foto barang yang ditemukan.
+                    </p>
+
+                    <small>
+                        Format JPG, JPEG, atau PNG.
+                    </small>
+
+                    <img
+                        id="previewFoto"
+                        src=""
+                        alt="Preview Foto"
+                        style="display: none;"
+                    >
+
+                </div>
+
+            </div>
+
+
+            <!-- DESKRIPSI -->
+            <div class="form-group">
+
+                <label for="deskripsi">
+                    Deskripsi atau Ciri-ciri <span>*</span>
+                </label>
+
+                <textarea
+                    id="deskripsi"
+                    name="deskripsi"
+                    rows="5"
+                    placeholder="Jelaskan warna, merek, kondisi, atau ciri khusus barang..."
+                    required
+                ></textarea>
+
+            </div>
+
+
+            <!-- LOKASI -->
+            <div class="form-group">
+
+                <label for="lokasi">
+                    Lokasi Ditemukan <span>*</span>
+                </label>
+
+                <input
+                    type="text"
+                    id="lokasi"
+                    name="lokasi_ditemukan"
+                    placeholder="Contoh: Gedung Fakultas Ilmu Komputer"
+                    maxlength="150"
+                    required
+                >
+
+            </div>
+
+
+            <!-- TANGGAL -->
+            <div class="form-group">
+
+                <label for="tanggal">
+                    Tanggal Ditemukan <span>*</span>
+                </label>
+
+                <input
+                    type="date"
+                    id="tanggal"
+                    name="tanggal_ditemukan"
+                    required
+                >
+
+            </div>
+
+
+            <!-- KONTAK -->
+            <div class="form-group">
+
+                <label for="kontak">
+                    Kontak Penemu <span>*</span>
+                </label>
+
+                <input
+                    type="tel"
+                    id="kontak"
+                    name="kontak_penemu"
+                    placeholder="Contoh: 081234567890"
+                    maxlength="20"
+                    required
+                >
+
+                <small>
+                    Masukkan nomor WhatsApp yang dapat dihubungi.
+                </small>
+
+            </div>
+            
+            <!-- TOMBOL -->
+            <div class="form-button">
+
+                <a href="index.html" class="btn-cancel">
+                    Batal
+                </a>
+
+                <button type="submit" class="btn-submit">
+                    Posting Barang
+                </button>
+
+            </div>
+
+        </form>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div>
+            <h2>LoFo - Lost and Found</h2>
+
+            <p>
+                © 2026 LoFo. All rights reserved.
+            </p>
+        </div>
+
+        <div class="telegram-container">
+            <a href="#" id="btnTelegram">
+                <i class="fa-brands fa-telegram" aria-hidden="true"></i>
+                Join Grup Telegram
+            </a>
+            <div id="pilihanGrup">
+                <a href="https://t.me/+5aT-_yGzYe01Nzc1" target="_blank" rel="noopener noreferrer">
+                    Grup Telegram 1
+                </a>
+                <a href="https://t.me/+99J6SUcgh8Y5ZjBl" target="_blank" rel="noopener noreferrer">
+                    Grup Telegram 2
+                </a>
+            </div>
+        </div>
+
+    </footer>
+    
+    <!-- JAVASCRIPT -->
+    <script src="js/script.js?v=20261111-2"></script>
+
+</body>
+</html>
